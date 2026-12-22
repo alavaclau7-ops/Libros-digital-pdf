@@ -2,7 +2,7 @@
 
 [Volver al catálogo](../README.md)
 
-15 títulos. Los enlaces abren los archivos o las páginas de origen; aún no son archivos locales de este repositorio.
+15 títulos. Dos libros están disponibles en PDF dentro del repositorio, y los demás mediante enlaces a sus fuentes.
 
 1. **Liderazgo visionario y trabajo en equipo**
    - [Fuente original / acceso](<https://rdigital.ueb.edu.ec/handle/123456789/8925>)
@@ -29,8 +29,10 @@
    - [Fuente original / acceso](<https://libros.utb.edu.ec/index.php/utb/catalog/book/127>)
 12. **El Criterio (EPUB o lectura en línea)**
    - [Fuente original / acceso](<https://www.gutenberg.org/ebooks/28929>)
+   - [PDF en el repositorio (conversión de la edición digital)](El_criterio.pdf)
 13. **El hombre mediocre (EPUB o lectura en línea)**
    - [Fuente original / acceso](<https://www.gutenberg.org/ebooks/64974>)
+   - [PDF en el repositorio (conversión de la edición digital)](El_hombre_mediocre.pdf)
 14. **Habilidades blandas que potencian la gestión empresarial**
    - [Fuente original / acceso](<https://libros.utb.edu.ec/index.php/utb/catalog/book/179>)
 15. **Empresas conscientes: liderazgo ágil, sostenibilidad, ética y transparencia en acción**
